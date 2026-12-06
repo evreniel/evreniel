@@ -48,7 +48,7 @@
 
 <div align="center">
 
-<img src="assets/stats.svg?v=3" width="100%" alt="GitHub statistics" />
+<img src="assets/stats.svg?v=4" width="100%" alt="GitHub statistics" />
 
 </div>
 

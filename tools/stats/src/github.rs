@@ -14,10 +14,6 @@ const QUERY: &str = r#"query {
         weeks { contributionDays { date } }
       }
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
-      totalCount
-      nodes { stargazers { totalCount } }
-    }
   }
 }"#;
 
@@ -88,15 +84,7 @@ pub fn fetch(token: &str) -> Result<Stats, Box<dyn std::error::Error>> {
         longest_streak = longest_streak.max(run);
     }
 
-    let stars = user["repositories"]["nodes"]
-        .as_array()
-        .map(|nodes| {
-            nodes
-                .iter()
-                .map(|node| node["stargazers"]["totalCount"].as_u64().unwrap_or(0) as u32)
-                .sum()
-        })
-        .unwrap_or(0);
+    let (stars, repos) = fetch_repos()?;
 
     Ok(Stats {
         total,
@@ -107,9 +95,29 @@ pub fn fetch(token: &str) -> Result<Stats, Box<dyn std::error::Error>> {
         pull_requests: number(collection, "totalPullRequestContributions"),
         issues: number(collection, "totalIssueContributions"),
         contributed: number(collection, "totalRepositoriesWithContributedCommits"),
-        repos: user["repositories"]["totalCount"].as_u64().unwrap_or(0) as u32,
+        repos,
         since: START_YEAR,
     })
+}
+
+fn fetch_repos() -> Result<(u32, u32), Box<dyn std::error::Error>> {
+    let payload: Value =
+        ureq::get("https://api.github.com/users/evreniel/repos?per_page=100&type=owner")
+            .set("Accept", "application/vnd.github+json")
+            .set("User-Agent", "profile-stats")
+            .call()?
+            .into_json()?;
+    let mut stars = 0;
+    let mut repos = 0;
+    if let Some(items) = payload.as_array() {
+        for repo in items {
+            if repo["fork"].as_bool() == Some(false) {
+                stars += repo["stargazers_count"].as_u64().unwrap_or(0) as u32;
+                repos += 1;
+            }
+        }
+    }
+    Ok((stars, repos))
 }
 
 fn number(value: &Value, key: &str) -> u32 {
