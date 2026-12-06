@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="stats-title stats-desc">
+<title id="stats-title">GitHub statistics</title>
+<desc id="stats-desc">Monochrome panel with contribution totals, streaks, stars, commits, pull requests, issues, contributed repositories, and public repository count.</desc>
+<rect x="0.5" y="0.5" width="1199" height="239" rx="18" fill="#0A0A0A" stroke="#232323"/>
+<text x="32" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2" fill="#888888">GITHUB STATISTICS</text>
+<text x="1168" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.5" text-anchor="end" fill="#555555">SINCE 2023</text>
+<line x1="32" y1="52" x2="1168" y2="52" stroke="#232323"/>
+<text x="32" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">TOTAL CONTRIBUTIONS</text>
+<text x="32" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">5,334</text>
+<line x1="400" y1="60" x2="400" y2="232" stroke="#1A1A1A"/>
+<text x="416" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">CURRENT STREAK</text>
+<text x="416" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">1,437</text>
+<line x1="784" y1="60" x2="784" y2="232" stroke="#1A1A1A"/>
+<text x="800" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">LONGEST STREAK</text>
+<text x="800" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">1,437</text>
+<text x="32" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">STARS</text>
+<text x="32" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">144</text>
+<line x1="400" y1="60" x2="400" y2="232" stroke="#1A1A1A"/>
+<text x="416" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">COMMITS (1Y)</text>
+<text x="416" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">598</text>
+<line x1="784" y1="60" x2="784" y2="232" stroke="#1A1A1A"/>
+<text x="800" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">PULL REQUESTS (1Y)</text>
+<text x="800" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">36</text>
+<text x="32" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">ISSUES (1Y)</text>
+<text x="32" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">35</text>
+<line x1="400" y1="60" x2="400" y2="232" stroke="#1A1A1A"/>
+<text x="416" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">CONTRIBUTED TO (1Y)</text>
+<text x="416" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">10</text>
+<line x1="784" y1="60" x2="784" y2="232" stroke="#1A1A1A"/>
+<text x="800" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#888888">PUBLIC REPOS</text>
+<text x="800" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" fill="#FFFFFF">33</text>
+</svg>
