@@ -48,10 +48,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=evreniel&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D0D0D&title_color=FFFFFF&text_color=888888&icon_color=FFFFFF&border_radius=0" width="49%" alt="GitHub statistics" />
-<img src="https://streak-stats.demolab.com?user=evreniel&hide_border=true&background=0D0D0D&stroke=262626&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=888888&dates=555555&border_radius=0" width="49%" alt="GitHub streak statistics" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=evreniel&bg_color=0D0D0D&color=888888&line=FFFFFF&point=FFFFFF&area=true&area_color=222222&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="GitHub contribution graph" />
+<img src="assets/stats.svg?v=3" width="100%" alt="GitHub statistics" />
 
 </div>
 

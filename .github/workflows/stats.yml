@@ -1,0 +1,68 @@
+name: stats
+
+on:
+  schedule:
+    - cron: "0 17 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+      - name: Render the statistics panel
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: cargo run --manifest-path tools/stats/Cargo.toml
+      - name: Check the rendered panel
+        id: diff
+        run: |
+          if git diff --quiet -- assets/stats.svg; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Bump the cache key
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          version=$(TZ=Asia/Jakarta date +%F)
+          sed -i -E "s#assets/stats.svg\?v=[^\"]+#assets/stats.svg?v=${version}#" README.md
+          grep -q "assets/stats.svg?v=${version}" README.md
+      - name: Commit the panel to main
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          svg=$(base64 -w0 assets/stats.svg)
+          readme=$(base64 -w0 README.md)
+          head=$(git rev-parse HEAD)
+          query='mutation($input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: $input) { commit { oid url } } }'
+          jq -n \
+            --arg query "$query" \
+            --arg svg "$svg" \
+            --arg readme "$readme" \
+            --arg head "$head" \
+            '{
+              query: $query,
+              variables: {
+                input: {
+                  branch: { repositoryNameWithOwner: "evreniel/evreniel", branchName: "main" },
+                  message: { headline: "chore: refresh profile statistics" },
+                  fileChanges: { additions: [
+                    { path: "assets/stats.svg", contents: $svg },
+                    { path: "README.md", contents: $readme }
+                  ]},
+                  expectedHeadOid: $head
+                }
+              }
+            }' | gh api graphql --input -
