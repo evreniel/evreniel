@@ -51,7 +51,7 @@ pub fn render(stats: &Stats) -> String {
     );
     let _ = write!(
         out,
-        r##"<text x="44" y="150" font-family="{MONO}" font-size="76" fill="#FFFFFF">{}</text>"##,
+        r##"<text x="44" y="150" font-family="{MONO}" font-size="76" font-weight="600" fill="#FFFFFF">{}</text>"##,
         comma(stats.total)
     );
     let _ = write!(
@@ -83,7 +83,7 @@ pub fn render(stats: &Stats) -> String {
         );
         let _ = write!(
             out,
-            r##"<text x="{x}" y="{value_y}" font-family="{MONO}" font-size="26" fill="#FFFFFF">{}</text>"##,
+            r##"<text x="{x}" y="{value_y}" font-family="{MONO}" font-size="26" font-weight="600" fill="#FFFFFF">{}</text>"##,
             comma(*value)
         );
     }
