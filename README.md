@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="A monochrome spiral galaxy turning slowly over a star field, with a small companion galaxy and meteors crossing the dark" />
+<img src="assets/banner.svg?v=2026-12-15" width="100%" alt="A monochrome spiral galaxy turning slowly over a star field, with a small companion galaxy and meteors crossing the dark" />
 
 </div>
 
@@ -48,7 +48,7 @@
 
 <div align="center">
 
-<img src="assets/stats.svg?v=2026-12-14" width="100%" alt="GitHub statistics" />
+<img src="assets/stats.svg?v=2026-12-15" width="100%" alt="GitHub statistics: contributions since 2023, current streak, stars, active repositories, and a contribution calendar" />
 
 </div>
 
@@ -56,12 +56,12 @@
 
 <div align="center">
 
-<img src="assets/contributions.svg" width="100%" alt="Animated contribution grid with a wandering snake" />
+<img src="assets/contributions.svg?v=2026-12-15" width="100%" alt="Animated contribution grid with a wandering snake" />
 
 </div>
 
 ---
 
 <div align="center">
-<sub>Evren Delacroix - A universe at the crossroads.</sub>
+<sub>Evren Delacroix - A universe at the crossroads. | <a href="tools/">Generators</a></sub>
 </div>

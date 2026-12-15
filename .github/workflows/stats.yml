@@ -19,11 +19,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
       - name: Render the statistics panel
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: cargo run --manifest-path tools/stats/Cargo.toml
+        run: node tools/generate.mjs stats
       - name: Check the rendered panel
         id: diff
         run: |
@@ -56,7 +55,7 @@ jobs:
               query: $query,
               variables: {
                 input: {
-                  branch: { repositoryNameWithOwner: "evreniel/evreniel", branchName: "main" },
+                  branch: { repositoryNameWithOwner: "${{ github.repository }}", branchName: "${{ github.event.repository.default_branch }}" },
                   message: { headline: "chore: refresh profile statistics" },
                   fileChanges: { additions: [
                     { path: "assets/stats.svg", contents: $svg },
