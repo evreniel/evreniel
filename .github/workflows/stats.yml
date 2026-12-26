@@ -42,14 +42,18 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          svg=$(base64 -w0 assets/stats.svg)
-          readme=$(base64 -w0 README.md)
+          svg_file=$(mktemp)
+          readme_file=$(mktemp)
+          payload_file=$(mktemp)
+          trap 'rm -f "$svg_file" "$readme_file" "$payload_file"' EXIT
+          base64 -w0 assets/stats.svg > "$svg_file"
+          base64 -w0 README.md > "$readme_file"
           head=$(git rev-parse HEAD)
           query='mutation($input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: $input) { commit { oid url } } }'
           jq -n \
             --arg query "$query" \
-            --arg svg "$svg" \
-            --arg readme "$readme" \
+            --rawfile svg "$svg_file" \
+            --rawfile readme "$readme_file" \
             --arg head "$head" \
             '{
               query: $query,
@@ -64,4 +68,5 @@ jobs:
                   expectedHeadOid: $head
                 }
               }
-            }' | gh api graphql --input -
+            }' > "$payload_file"
+          gh api graphql --input "$payload_file"
