@@ -60,7 +60,7 @@ The banner uses CSS for star twinkle, meteors, and galaxy rotation, and respects
 
 ## Workflow
 
-`.github/workflows/stats.yml` runs every Sunday, regenerates `assets/stats.svg`, bumps its README cache key, and commits the result to `main`. The banner and snake are regenerated manually when their source or design changes. Bump their `?v=` cache keys in `README.md` after regenerating.
+`.github/workflows/stats.yml` runs every day at 17:00 UTC (00:00 WIB), regenerates `assets/stats.svg`, bumps its README cache key, and commits the result to `main`. The banner and snake are regenerated manually when their source or design changes. Bump their `?v=` cache keys in `README.md` after regenerating.
 
 ## License
 
