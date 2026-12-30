@@ -48,7 +48,7 @@
 
 <div align="center">
 
-<img src="assets/stats.svg?v=2026-12-30" width="100%" alt="GitHub statistics: contributions since 2023, current streak, stars, active repositories, and a contribution calendar" />
+<img src="assets/stats.svg?v=2026-12-31" width="100%" alt="GitHub statistics: contributions since 2023, current streak, stars, active repositories, and a contribution calendar" />
 
 </div>
 
