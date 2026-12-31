@@ -20,4 +20,4 @@ assignees: ''
 
 **Design notes**
 
-<!-- Keep the monochrome constraint in mind: black, white, and grey only -->
+<!-- Keep the Nocturne Crimson palette in mind: ink, ivory, cool grey, crimson, and subtle shark teal -->

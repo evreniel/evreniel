@@ -4,11 +4,19 @@
   "utcOffsetMinutes": 420,
   "seed": 20260716,
   "colors": {
-    "background": "#0A0A0A",
-    "border": "#232323",
-    "foreground": "#FFFFFF",
-    "sky": "#131313",
-    "void": "#030303"
+    "background": "#0B0E13",
+    "surface": "#141922",
+    "border": "#3B4454",
+    "foreground": "#E8E4DD",
+    "muted": "#9AA3B2",
+    "secondary": "#8FA3B8",
+    "crimson": "#EA5367",
+    "crimsonDeep": "#7A1D2B",
+    "tertiary": "#3FA7B2",
+    "highlight": "#FFF7F5",
+    "sky": "#141922",
+    "void": "#0B0E13",
+    "heat": ["#1A202B", "#3B1B26", "#5E1E2E", "#7A1D2B", "#EA5367"]
   },
   "banner": {
     "width": 1200,

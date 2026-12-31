@@ -1,13 +1,12 @@
 import { mulberry32 } from "./random.mjs";
 import { n, panel, svgDoc } from "./svg.mjs";
 
-const LEVELS = ["#1B1B1B", "#2C2C2C", "#464646", "#6E6E6E"];
-
 function level(count) {
   if (count <= 0) return 0;
   if (count <= 2) return 1;
   if (count <= 5) return 2;
-  return 3;
+  if (count <= 9) return 3;
+  return 4;
 }
 
 function neighbors(cols, rows, index) {
@@ -79,6 +78,7 @@ function dataCounts(days, cols, rows) {
 
 export function renderSnake({ config, seed, days = null }) {
   const { width, height, cols, rows, cell, gap, duration } = config.snake;
+  const { colors } = config;
   const rng = mulberry32(seed ^ 0x5a4e);
   const total = cols * rows;
   const gridW = cols * cell + (cols - 1) * gap;
@@ -101,13 +101,13 @@ export function renderSnake({ config, seed, days = null }) {
     const times = `0;${dim.toFixed(4)};${(dim + 0.006).toFixed(4)};${restore.toFixed(4)};${(restore + 0.022).toFixed(4)};1`;
     const x = x0 + (index % cols) * (cell + gap);
     const y = y0 + Math.floor(index / cols) * (cell + gap);
-    return `<rect x="${n(x)}" y="${n(y)}" width="${cell}" height="${cell}" rx="3" fill="${LEVELS[level(count)]}">`
+    return `<rect x="${n(x)}" y="${n(y)}" width="${cell}" height="${cell}" rx="3" fill="${colors.heat[level(count)]}">`
       + `<animate attributeName="opacity" values="1;1;0.12;0.12;1;1" keyTimes="${times}" dur="${duration}s" repeatCount="indefinite"/></rect>`;
   }).join("");
 
   const defs = `<defs>
-    <radialGradient id="ambient" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-    <radialGradient id="halo"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/><stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.2"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ambient" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="${colors.crimson}" stop-opacity="0.06"/><stop offset="100%" stop-color="${colors.crimson}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="halo"><stop offset="0%" stop-color="${colors.crimson}" stop-opacity="0.75"/><stop offset="45%" stop-color="${colors.crimson}" stop-opacity="0.2"/><stop offset="100%" stop-color="${colors.crimson}" stop-opacity="0"/></radialGradient>
     <filter id="glow-wide" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
     <filter id="glow-mid" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
     <filter id="glow-head" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -118,14 +118,14 @@ export function renderSnake({ config, seed, days = null }) {
 
   const body = `<g>
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.95;0.98;1" dur="${duration}s" repeatCount="indefinite"/>
-    <use href="#snake" stroke="#FFFFFF" stroke-width="34" opacity="0.2" filter="url(#glow-wide)"><animate attributeName="opacity" values="0.15;0.26;0.15" dur="4.5s" repeatCount="indefinite"/></use>
-    <use href="#snake" stroke="#FFFFFF" stroke-width="20" opacity="0.4" filter="url(#glow-mid)"/>
-    <use href="#snake" stroke="#FFFFFF" stroke-width="11" opacity="0.7"/>
-    <use href="#snake" stroke="#FFFFFF" stroke-width="7"/>
+    <use href="#snake" stroke="${colors.crimson}" stroke-width="34" opacity="0.2" filter="url(#glow-wide)"><animate attributeName="opacity" values="0.15;0.26;0.15" dur="4.5s" repeatCount="indefinite"/></use>
+    <use href="#snake" stroke="${colors.crimson}" stroke-width="20" opacity="0.4" filter="url(#glow-mid)"/>
+    <use href="#snake" stroke="${colors.crimson}" stroke-width="11" opacity="0.7"/>
+    <use href="#snake" stroke="${colors.highlight}" stroke-width="7"/>
     <g>
       <circle r="48" fill="url(#halo)"><animate attributeName="r" values="46;50;46" dur="3s" repeatCount="indefinite"/></circle>
-      <circle r="8.5" fill="#FFFFFF" filter="url(#glow-head)"/>
-      <circle r="4.5" fill="#FFFFFF"/>
+      <circle r="8.5" fill="${colors.highlight}" filter="url(#glow-head)"/>
+      <circle r="4.5" fill="${colors.highlight}"/>
       <animateMotion dur="${duration}s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.923;1" path="${d}"/>
     </g>
   </g>`;
@@ -138,10 +138,10 @@ export function renderSnake({ config, seed, days = null }) {
 
   return svgDoc({
     id: "snake",
-    title: "Contribution grid with a wandering snake",
-    desc: "A monochrome contribution grid. A glowing white snake follows a self avoiding route across every cell, dimming each cell it passes and restoring the grid before the loop.",
+    title: "Contribution grid with a crimson wandering snake",
+    desc: "A crimson contribution grid. A glowing crimson snake with an ivory core follows a self avoiding route across every cell, dimming each cell it passes and restoring the grid before the loop.",
     width,
     height,
-    body: `${defs}${panel(width, height, config.colors.background, config.colors.border)}${scene}`,
+    body: `${defs}${panel(width, height, colors.background, colors.border)}${scene}`,
   });
 }
