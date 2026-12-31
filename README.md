@@ -1,54 +1,54 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2026-12-15" width="100%" alt="A monochrome spiral galaxy turning slowly over a star field, with a small companion galaxy and meteors crossing the dark" />
+<img src="assets/banner.svg?v=2027-01-01" width="100%" alt="A crimson spiral galaxy turning slowly over a star field, with a small shark teal companion galaxy and crimson meteors crossing the dark" />
 
 </div>
 
 ---
 
 <p align="center">
-<img src="https://cdn.simpleicons.org/rust/888888" width="30" height="30" alt="Rust" />
+<img src="https://cdn.simpleicons.org/rust/EA5367" width="30" height="30" alt="Rust" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/go/888888" width="30" height="30" alt="Go" />
+<img src="https://cdn.simpleicons.org/go/EA5367" width="30" height="30" alt="Go" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/typescript/888888" width="30" height="30" alt="TypeScript" />
+<img src="https://cdn.simpleicons.org/typescript/EA5367" width="30" height="30" alt="TypeScript" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/python/888888" width="30" height="30" alt="Python" />
+<img src="https://cdn.simpleicons.org/python/EA5367" width="30" height="30" alt="Python" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/php/888888" width="30" height="30" alt="PHP" />
+<img src="https://cdn.simpleicons.org/php/EA5367" width="30" height="30" alt="PHP" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/archlinux/888888" width="30" height="30" alt="Arch Linux" />
+<img src="https://cdn.simpleicons.org/archlinux/EA5367" width="30" height="30" alt="Arch Linux" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/debian/888888" width="30" height="30" alt="Debian" />
+<img src="https://cdn.simpleicons.org/debian/EA5367" width="30" height="30" alt="Debian" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/redhat/888888" width="30" height="30" alt="Red Hat Enterprise Linux" />
+<img src="https://cdn.simpleicons.org/redhat/EA5367" width="30" height="30" alt="Red Hat Enterprise Linux" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/kalilinux/888888" width="30" height="30" alt="Kali Linux" />
+<img src="https://cdn.simpleicons.org/kalilinux/EA5367" width="30" height="30" alt="Kali Linux" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/parrotsecurity/888888" width="30" height="30" alt="Parrot OS" />
+<img src="https://cdn.simpleicons.org/parrotsecurity/EA5367" width="30" height="30" alt="Parrot OS" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/podman/888888" width="30" height="30" alt="Podman" />
+<img src="https://cdn.simpleicons.org/podman/EA5367" width="30" height="30" alt="Podman" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/react/888888" width="30" height="30" alt="React" />
+<img src="https://cdn.simpleicons.org/react/EA5367" width="30" height="30" alt="React" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/nextdotjs/888888" width="30" height="30" alt="Next.js" />
+<img src="https://cdn.simpleicons.org/nextdotjs/EA5367" width="30" height="30" alt="Next.js" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/nuxt/888888" width="30" height="30" alt="Nuxt" />
+<img src="https://cdn.simpleicons.org/nuxt/EA5367" width="30" height="30" alt="Nuxt" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tailwindcss/888888" width="30" height="30" alt="Tailwind CSS" />
+<img src="https://cdn.simpleicons.org/tailwindcss/EA5367" width="30" height="30" alt="Tailwind CSS" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/postgresql/888888" width="30" height="30" alt="PostgreSQL" />
+<img src="https://cdn.simpleicons.org/postgresql/EA5367" width="30" height="30" alt="PostgreSQL" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/redis/888888" width="30" height="30" alt="Redis" />
+<img src="https://cdn.simpleicons.org/redis/EA5367" width="30" height="30" alt="Redis" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/git/888888" width="30" height="30" alt="Git" />
+<img src="https://cdn.simpleicons.org/git/EA5367" width="30" height="30" alt="Git" />
 </p>
 
 ---
 
 <div align="center">
 
-<img src="assets/stats.svg?v=2026-12-31" width="100%" alt="GitHub statistics: contributions since 2023, current streak, stars, active repositories, and a contribution calendar" />
+<img src="assets/stats.svg?v=2027-01-01" width="100%" alt="GitHub statistics: contributions since 2023, current streak, stars, active repositories, and a contribution calendar" />
 
 </div>
 
@@ -56,7 +56,7 @@
 
 <div align="center">
 
-<img src="assets/contributions.svg?v=2026-12-15" width="100%" alt="Animated contribution grid with a wandering snake" />
+<img src="assets/contributions.svg?v=2027-01-01" width="100%" alt="Animated contribution grid with a wandering snake" />
 
 </div>
 

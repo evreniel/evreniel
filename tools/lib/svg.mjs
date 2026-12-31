@@ -15,7 +15,7 @@ export function panel(width, height, fill, stroke, radius = 18) {
 
 export function text(x, y, size, content, options = {}) {
   const {
-    fill = "#FFFFFF",
+    fill = "#E8E4DD",
     anchor = "start",
     weight = 600,
     spacing = 0,

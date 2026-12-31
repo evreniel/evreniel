@@ -29,7 +29,7 @@ git push -u origin docs/fix-typo
 ## Guidelines
 
 - Write documentation in English.
-- Keep the monochrome design: black, white, and grey only. No emoji, no colored badges.
+- Keep the Nocturne Crimson palette: ink, ivory, cool grey, crimson, and subtle shark teal. No emoji.
 - Do not use em dashes. Use a hyphen.
 - Keep the centered header block and left-aligned body sections.
 - Verify every changed link before opening a pull request.

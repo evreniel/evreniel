@@ -19,7 +19,7 @@ Closes #<!-- issue number, or remove this line -->
 - [ ] Markdown renders correctly on GitHub
 - [ ] Every changed link resolves
 - [ ] Header block stays centered, body sections stay left aligned
-- [ ] Monochrome only: black, white, and grey
+- [ ] Nocturne Crimson palette only: ink, ivory, cool grey, crimson, and subtle shark teal
 - [ ] No emoji and no em dash
 - [ ] Documentation in English
 

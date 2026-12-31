@@ -34,7 +34,7 @@ Flags:
 
 - `username`, `startYear`, `utcOffsetMinutes`: profile and date window.
 - `seed`: deterministic layout for all three assets.
-- `colors`: panel palette.
+- `colors`: Nocturne Crimson palette and heat scale.
 - `banner`: canvas, galaxy, companion, star, and meteor parameters.
 - `stats`: panel dimensions, heat grid cell size, and gap.
 - `snake`: canvas, grid dimensions, cell size, gap, and cycle duration.
